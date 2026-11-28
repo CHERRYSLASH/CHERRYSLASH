@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Monochrome header banner" height="210" />
+  <img src="./assets/banner.gif" alt="Monochrome header banner" height="210" />
 </p>
 
 <h1 align="center">Hi 👋, Chereub Rajesh</h1>
