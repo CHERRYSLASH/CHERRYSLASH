@@ -1,6 +1,5 @@
 <p align="center">
-  <!-- Save your header banner in your repo at assets/banner.png -->
-  <img src="./assets/banner.png" alt="Monochrome header banner" width="100%" />
+  <img src="./assets/banner.png" alt="Monochrome header banner" height="210" />
 </p>
 
 <h1 align="center">Hi 👋, Chereub Rajesh</h1>
@@ -36,8 +35,7 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <!-- Save your retro/pixel illustration in your repo at assets/pixel-art.png -->
-      <img src="./assets/pixel-art.png" alt="Pixel art illustration" width="220" />
+      <img src="./assets/pixel-art.png" alt="Pixel art illustration" width="200" />
     </td>
   </tr>
 </table>
@@ -65,37 +63,19 @@
 <h2 align="center">💻 Tech Stack</h2>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" width="34" height="34" title="Python" />  
-  <img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" width="34" height="34" title="FastAPI" />  
-
-  <img src="https://cdn.simpleicons.org/flutter/02569B" alt="Flutter" width="34" height="34" title="Flutter" />  
-  <img src="https://cdn.simpleicons.org/dart/0175C2" alt="Dart" width="34" height="34" title="Dart" />  
-  
-
-  <img src="https://cdn.simpleicons.org/sqlite/003B57" alt="SQLite" width="34" height="34" title="SQL / SQLite" />  
-  <img src="https://cdn.simpleicons.org/redis/FF4438" alt="Redis" width="34" height="34" title="Redis" />  
-  <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" width="34" height="34" title="Git" />
+  <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" width="32" height="32" title="Python" />  
+  <img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" width="32" height="32" title="FastAPI" />  
+  <img src="https://cdn.simpleicons.org/flutter/02569B" alt="Flutter" width="32" height="32" title="Flutter" />  
+  <img src="https://cdn.simpleicons.org/dart/0175C2" alt="Dart" width="32" height="32" title="Dart" />  
+  <img src="https://cdn.simpleicons.org/sqlite/003B57" alt="SQLite" width="32" height="32" title="SQL / SQLite" />  
+  <img src="https://cdn.simpleicons.org/redis/FF4438" alt="Redis" width="32" height="32" title="Redis" />
 </p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" width="34" height="34" title="Streamlit" />  
-
- 
-
-  <img src="https://cdn.simpleicons.org/firebase/DD2C00" alt="Firebase" width="34" height="34" title="Firebase" />  
-  <img src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="Google Cloud Platform" width="34" height="34" title="Google Cloud Platform" />  
-
-</p>
-
----
-
-<h2 align="center">🛠️ Featured Work</h2>
-
-<p align="center">
-  <b>Sorora Health</b> — Cross-platform Flutter app with Kotlin/Swift native bridging & zero-PII FastAPI backend<br/>
-  <b>Cogni Anchor</b> — Assistive AI mobile app using LangGraph, Whisper, TFLite & WebSockets<br/>
-  <b>Smart Local File Search Engine</b> — Real-time inverted-index & fuzzy search engine in Python, FastAPI & SQLite<br/>
-  <b>Revalue</b> — Modular mobile marketplace built with Flutter & Firebase
+  <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" width="32" height="32" title="Git" />  
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" width="32" height="32" title="Streamlit" />   
+  <img src="https://cdn.simpleicons.org/firebase/DD2C00" alt="Firebase" width="32" height="32" title="Firebase" />  
+  <img src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="Google Cloud Platform" width="32" height="32" title="Google Cloud Platform" />
 </p>
 
 ---
