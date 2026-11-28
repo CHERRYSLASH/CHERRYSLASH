@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.gif" alt="Monochrome header banner" height="210" />
+  <img src="./assets/banner.gif#gh-dark-mode-only" alt="Animated header banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, Chereub Rajesh</h1>
@@ -20,7 +20,7 @@
 
 <table>
   <tr>
-    <td width="62%" valign="middle">
+    <td width="60%" valign="middle">
       <p>
         <b>Chereub</b>, here — a Computer Science Engineering undergrad at <b>Manipal University Jaipur</b> and <b>Software Engineer Intern at Sorora Health</b>.
       </p>
@@ -34,8 +34,8 @@
         My goal is simple: write clean, low-latency code and engineer reliable systems that respect user privacy.
       </p>
     </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="./assets/pixel-art.png" alt="Pixel art illustration" width="200" />
+    <td width="40%" align="center" valign="middle">
+      <img src="./assets/pixel-art.png#gh-dark-mode-only" alt="Pixel art illustration" width="100%" />
     </td>
   </tr>
 </table>
@@ -73,7 +73,8 @@
 
 <p align="center">
   <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" width="32" height="32" title="Git" />  
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" width="32" height="32" title="Streamlit" />   
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" width="32" height="32" title="Streamlit" />  
+  <img src="https://cdn.simpleicons.org/opencv/5C3EE8" alt="OpenCV" width="32" height="32" title="OpenCV" />  
   <img src="https://cdn.simpleicons.org/firebase/DD2C00" alt="Firebase" width="32" height="32" title="Firebase" />  
   <img src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="Google Cloud Platform" width="32" height="32" title="Google Cloud Platform" />
 </p>
@@ -83,5 +84,5 @@
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CHERRYSLASH&theme=dark&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CHERRYSLASH&theme=dark&hide_border=true&background=0D1117#gh-dark-mode-only" alt="GitHub Streak" />
 </p>
