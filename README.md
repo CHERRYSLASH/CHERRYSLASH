@@ -2,7 +2,7 @@
   <img src="./assets/banner.gif#gh-dark-mode-only" alt="Animated header banner" width="100%" />
 </p>
 
-<h1 align="center">Hi 👋, Chereub Rajesh</h1>
+<h1 align="center">Hi I'm, Chereub Rajesh</h1>
 
 <h3 align="center">Software Engineer & Full-Stack Builder</h3>
 
