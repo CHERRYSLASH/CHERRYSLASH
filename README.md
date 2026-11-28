@@ -4,10 +4,10 @@
 
 <h1 align="center">Hi I'm, Chereub Rajesh</h1>
 
-<h3 align="center">Software Engineer & Full-Stack Builder</h3>
+<h3 align="center">Software Engineer & Flutter Developer</h3>
 
 <p align="center">
-  <code>Privacy-First Systems • Applied AI • Cross-Platform Apps</code>
+  <code>Mobile App Developement • Applied AI • Cross-Platform Apps</code>
 </p>
 
 <p align="center">
