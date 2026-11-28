@@ -69,7 +69,7 @@
   </a>
      
   <a href="https://linkedin.com/in/chereub-rajesh">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="32" height="32" />
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="LinkedIn" width="32" height="32" />
   </a>
      
   <a href="mailto:chereubrajesh.k@gmail.com">
