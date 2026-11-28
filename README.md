@@ -42,6 +42,25 @@
 
 ---
 
+<h2 align="center">🛠️ Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/olildu/cogni_anchor"><b>Cogni Anchor</b></a> — Assistive AI app for cognitive support with LangGraph, Whisper voice AI, on-device TFLite facial recognition, and real-time WebSockets & FCM<br/>
+  <code>Flutter • Python • LangGraph • Firebase • TFLite</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/CHERRYSLASH/Search-Engine"><b>Smart Local File Search Engine</b></a> — High-speed local file search with inverted indexing, OS file system watchers, relevance/recency ranking, and fuzzy search<br/>
+  <code>Python • FastAPI • SQLite</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/CHERRYSLASH/Revalue"><b>Revalue</b></a> — Mobile marketplace with category browsing, Firebase Authentication, modular UI components, and personalized recommendation support<br/>
+  <code>Flutter • Firebase</code>
+</p>
+
+---
+
 <h2 align="center">🤝 Connect</h2>
 
 <p align="center">
