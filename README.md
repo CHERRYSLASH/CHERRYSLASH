@@ -35,7 +35,7 @@
       </p>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="./assets/pixel-art.png#gh-dark-mode-only" alt="Pixel art illustration" width="100%" />
+      <img src="./assets/pixel-art-glitch.gif#gh-dark-mode-only" alt="Pixel art illustration" width="100%" />
     </td>
   </tr>
 </table>
